@@ -1,3 +1,7 @@
+# My First GitHub Project
+
+This is a simple project.
+
 # FitTrack
 A MERN-stack fitness tracker app.
 
